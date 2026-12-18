@@ -1,0 +1,6 @@
+{
+  "name": "Finashore – Centre d'Appel Casablanca Sidi Maarouf",
+  "description": "Site officiel de Finashore, centre d'appel et d'expérience client multicanal basé à Sidi Maarouf, Casablanca. Externalisation BPO, service client, télévente, support technique et carrières.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

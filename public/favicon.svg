@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="finashore-bg" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B2A6B"/>
+      <stop offset="55%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="finashore-arc" x1="16" y1="16" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#finashore-bg)"/>
+  <path d="M20 28C20 20.268 26.268 14 34 14C41.732 14 48 20.268 48 28V33" stroke="url(#finashore-arc)" stroke-width="3.6" stroke-linecap="round"/>
+  <rect x="44" y="28" width="6" height="11" rx="3" fill="#FFFFFF"/>
+  <path d="M23 26H39C40.1046 26 41 26.8954 41 28V28C41 29.1046 40.1046 30 39 30H27V35H36C37.1046 35 38 35.8954 38 37V37C38 38.1046 37.1046 39 36 39H27V47C27 48.1046 26.1046 49 25 49H24C22.8954 49 22 48.1046 22 47V27C22 26.4477 22.4477 26 23 26Z" fill="#FFFFFF"/>
+  <circle cx="44" cy="45" r="3.5" fill="#FDE68A"/>
+</svg>
