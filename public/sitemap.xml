@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://finashore-casa-six.vercel.app/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://finashore-casa-six.vercel.app/src/assets/images/finashore_plateau_casablanca_1797581720364.jpg</image:loc>
+      <image:title>Plateau moderne du centre d'appel Finashore à Sidi Maarouf, Casablanca</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://finashore-casa-six.vercel.app/src/assets/images/finashore_conseillere_portrait_1797581721685.jpg</image:loc>
+      <image:title>Conseillère clientèle Finashore à Casablanca</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://finashore-casa-six.vercel.app/src/assets/images/finashore_equipe_briefing_1797581722396.jpg</image:loc>
+      <image:title>Équipe relation client Finashore en briefing à Sidi Maarouf</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://finashore-casa-six.vercel.app/src/assets/images/finashore_support_technique_1797581722019.jpg</image:loc>
+      <image:title>Support technique N1/N2 Finashore Casablanca</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://finashore-casa-six.vercel.app/src/assets/images/finashore_sidi_maarouf_campus_1797581723370.jpg</image:loc>
+      <image:title>Campus Finashore à Sidi Maarouf, Casablanca</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://finashore-casa-six.vercel.app/src/assets/images/finashore_formation_academy_1797581721306.jpg</image:loc>
+      <image:title>Finashore Academy – Formation et coaching à Casablanca</image:title>
+    </image:image>
+  </url>
+</urlset>
